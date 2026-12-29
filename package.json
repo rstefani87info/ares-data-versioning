@@ -1,0 +1,24 @@
+{
+  "name": "@ares/data-versioning",
+  "version": "1.0.0",
+  "description": "Version number utilities",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "version",
+    "versioning",
+    "semver"
+  ],
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "dependencies": {
+    "@ares/data-text": "workspace:^"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
