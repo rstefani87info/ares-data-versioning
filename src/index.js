@@ -16,6 +16,7 @@ export function isCompatibleVersionPercentage(version1, version2){
      return 100;
 }
 
+// eslint-disable-next-line consistent-return
 export function versionTokensToString(version, separator = '.'){
     if(Array.isArray(version))
         {return version.join(separator);}
@@ -81,6 +82,7 @@ export function normalizeVersionNumber(version){
 }
 
 export function normalizeVersionNumberTokens(version){
+    // eslint-disable-next-line no-useless-assignment
     let tokes = [];
     if(typeof version === "string")
         {tokes = version.split('.');}
